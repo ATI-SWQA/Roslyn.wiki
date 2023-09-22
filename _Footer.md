@@ -1,3 +1,3 @@
 ## 테스트 위키
 
-* 1. 1. > ㅇㄹㅇㄹ
+[[issue]](https://github.com/ATI-SWQA/ActionsTest/issues/29)
