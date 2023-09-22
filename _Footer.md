@@ -1,3 +1,3 @@
 ## 테스트 위키
 
-[[issue internal-ref]]
+[issue](https://github.com/ATI-SWQA/ActionsTest/issues/29)
